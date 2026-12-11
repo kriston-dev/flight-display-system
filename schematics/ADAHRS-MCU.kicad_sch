@@ -10,7 +10,7 @@
 		(rev "H")
 		(comment 1 "The SSA automatically does chip selects while SSD is manual. Both are for barometer.")
 		(comment 2 "NHET output needs to be 1MHz")
-		(comment 3 "the dc/dc power rails has the pg1 and pg2 pins that give pilots data of the power")
+		(comment 3 "the dc/dc power rails has the pg1 and pg2 pins that give pilots data of the power.")
 	)
 	(lib_symbols
 		(symbol "74xGxx:74LVC3G34"
